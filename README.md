@@ -23,13 +23,13 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [ez-stack](https://github.com/rohoswagger/ez-stack) - Stacked pull request command-line tool aimed at coding agents, with worktree management and one pull request per change.
 - [gh-stack](https://github.com/github/gh-stack) - GitHub's official GitHub CLI extension for creating stacked branches, keeping them rebased and setting each pull request's base branch.
 - [ghstack](https://github.com/ezyang/ghstack) - Submits each commit on a branch as its own GitHub pull request, so that a stack of commits becomes a stack of reviews.
+- [Git Town](https://github.com/git-town/git-town) - Git extension with high-level commands for branch workflows, including creating, syncing and shipping stacked changes.
 - [git-branchless](https://github.com/arxanas/git-branchless) - Suite of Git tools for working with commits instead of branches, with a commit graph view, undo and in-memory rebases of whole stacks.
 - [git-gud](https://github.com/mrmans0n/git-gud) - Stacked-diffs command-line tool for GitHub and GitLab, inspired by Gerrit, Phabricator and Graphite.
 - [git-machete](https://github.com/VirtusLab/git-machete) - Organises related branches into a tree, shows which ones need a rebase or merge, and keeps their pull requests in sync.
 - [git-pile](https://github.com/keith/git-pile) - Stacked-diff workflow for GitHub where you commit on one branch and each commit becomes its own pull request.
 - [git-spice](https://github.com/abhinav/git-spice) - Manages stacks of Git branches, restacks them after changes and submits them as GitHub or GitLab pull requests.
 - [git-stack](https://github.com/gitext-rs/git-stack) - Stacked branch management for Git that shows the stack, rebases it onto upstream and pushes ready branches.
-- [Git Town](https://github.com/git-town/git-town) - Git extension with high-level commands for branch workflows, including creating, syncing and shipping stacked changes.
 - [revup](https://github.com/Skydio/revup) - Uploads a set of commits once and creates or updates several relative GitHub pull requests, with revision tracking between uploads.
 - [spr (ejoffe)](https://github.com/ejoffe/spr) - Creates and updates one GitHub pull request per commit, so a branch of commits becomes a stack of pull requests.
 - [spr (spacedentist)](https://github.com/spacedentist/spr) - Submits individual, amendable and rebaseable commits to GitHub as pull requests, in the Phabricator style.
