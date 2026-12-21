@@ -30,6 +30,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [git-pile](https://github.com/keith/git-pile) - Stacked-diff workflow for GitHub where you commit on one branch and each commit becomes its own pull request.
 - [git-spice](https://github.com/abhinav/git-spice) - Manages stacks of Git branches, restacks them after changes and submits them as GitHub or GitLab pull requests.
 - [git-stack](https://github.com/gitext-rs/git-stack) - Stacked branch management for Git that shows the stack, rebases it onto upstream and pushes ready branches.
+- [git-stk](https://github.com/lararosekelley/git-stk) - Git-native stacked branch helper with GitHub, GitLab and Gitea/Forgejo integration.
 - [revup](https://github.com/Skydio/revup) - Uploads a set of commits once and creates or updates several relative GitHub pull requests, with revision tracking between uploads.
 - [spr (ejoffe)](https://github.com/ejoffe/spr) - Creates and updates one GitHub pull request per commit, so a branch of commits becomes a stack of pull requests.
 - [spr (spacedentist)](https://github.com/spacedentist/spr) - Submits individual, amendable and rebaseable commits to GitHub as pull requests, in the Phabricator style.
